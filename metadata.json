@@ -1,0 +1,7 @@
+{
+  "name": "Analizador de Hooks y Texto de Video",
+  "description": "Una herramienta avanzada impulsada por IA para diagnosticar hooks de engagement, densidad de texto y proporcionar sugerencias de mejora accionables para contenido de redes sociales.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
